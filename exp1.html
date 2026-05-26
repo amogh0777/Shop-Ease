@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Product details for shoes">
+  <title>Product Name - ShoeStore</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header Section (same as index.html) -->
+  <header class="header">
+    <!-- Header content same as index.html -->
+  </header>
+  
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="products.html?category=men" id="product-category-link">Men's Shoes</a></li>
+        <li id="product-name">Product Name</li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- Product Detail Section -->
+  <section class="product-detail-section section-padding">
+    <div class="container">
+      <div class="product-detail">
+        <div class="product-gallery">
+          <div class="main-image">
+            <img src="images/products/product-large.jpg" alt="Product Name" id="main-product-image">
+          </div>
+          <div class="thumbnail-images" id="thumbnail-gallery">
+            <div class="thumbnail active">
+              <img src="images/products/product-thumb-1.jpg" alt="Thumbnail 1" data-src="images/products/product-large.jpg">
+            </div>
+            <div class="thumbnail">
+              <img src="images/products/product-thumb-2.jpg" alt="Thumbnail 2" data-src="images/products/product-large-2.jpg">
+            </div>
+            <div class="thumbnail">
+              <img src="images/products/product-thumb-3.jpg" alt="Thumbnail 3" data-src="images/products/product-large-3.jpg">
+            </div>
+            <div class="thumbnail">
+              <img src="images/products/product-thumb-4.jpg" alt="Thumbnail 4" data-src="images/products/product-large-4.jpg">
+            </div>
+          </div>
+        </div>
+        
+        <div class="product-info">
+          <h1 class="product-title" id="product-title">Ultra Boost Running Shoes</h1>
+          <div class="product-meta">
+            <div class="product-brand" id="product-brand">Adidas</div>
+            <div class="product-sku">SKU: <span id="product-sku">ADS-UB21-BLK</span></div>
+          </div>
+          
+          <div class="product-rating" id="product-rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <span class="rating-count">(<span id="review-count">24</span> Reviews)</span>
+          </div>
+          
+          <div class="product-price" id="product-price">
+            <span class="current-price">$129.99</span>
+            <span class="old-price">$159.99</span>
+            <span class="discount">-19%</span>
+          </div>
+          
+          <div class="product-description" id="product-description">
+            <p>Experience next-level performance with the Ultra Boost running shoes. Designed with responsive cushioning and a supportive fit, these shoes provide exceptional comfort for both athletes and casual wearers.</p>
+          </div>
+          
+          <div class="product-colors">
+            <h3>Color:</h3>
+            <div class="color-options" id="color-options">
+              <div class="color-option active" data-color="Black" style="background-color: #000;">
+                <span class="color-name">Black</span>
+              </div>
+              <div class="color-option" data-color="White" style="background-color: #fff;">
+                <span class="color-name">White</span>
+              </div>
+              <div class="color-option" data-color="Red" style="background-color: #e63946;">
+                <span class="color-name">Red</span>
+              </div>
+              <div class="color-option" data-color="Blue" style="background-color: #457b9d;">
+                <span class="color-name">Blue</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="product-sizes">
+            <h3>Size:</h3>
+            <div class="size-options" id="size-options">
+              <div class="size-option" data-size="7">7</div>
+              <div class="size-option" data-size="7.5">7.5</div>
+              <div class="size-option" data-size="8">8</div>
+              <div class="size-option active" data-size="8.5">8.5</div>
+              <div class="size-option" data-size="9">9</div>
+              <div class="size-option" data-size="9.5">9.5</div>
+              <div class="size-option" data-size="10">10</div>
+              <div class="size-option" data-size="10.5">10.5</div>
+              <div class="size-option" data-size="11">11</div>
+              <div class="size-option" data-size="11.5">11.5</div>
+              <div class="size-option" data-size="12">12</div>
+              <div class="size-option" data-size="13">13</div>
+            </div>
+            <a href="size-guide.html" class="size-guide-link">Size Guide</a>
+          </div>
+          
+          <div class="product-quantity">
+            <h3>Quantity:</h3>
+            <div class="quantity-selector">
+              <button class="quantity-btn decrease">-</button>
+              <input type="number" id="quantity" name="quantity" value="1" min="1" max="10">
+              <button class="quantity-btn increase">+</button>
+            </div>
+          </div>
+          
+          <div class="product-actions">
+            <button class="btn btn-primary add-to-cart-btn" id="add-to-cart">
+              <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+            <button class="btn btn-outline wishlist-btn" id="add-to-wishlist">
+              <i class="far fa-heart"></i> Add to Wishlist
+            </button>
+          </div>
+          
+          <div class="product-details-tabs">
+            <div class="tabs">
+              <button class="tab-btn active" data-tab="details">Details</button>
+              <button class="tab-btn" data-tab="features">Features</button>
+              <button class="tab-btn" data-tab="size-fit">Size & Fit</button>
+            </div>
+            
+            <div class="tab-content active" id="details-tab">
+              <ul class="product-details-list">
+                <li><strong>Upper Material:</strong> Primeknit textile</li>
+                <li><strong>Outsole:</strong> Rubber</li>
+                <li><strong>Closure:</strong> Lace-up</li>
+                <li><strong>Gender:</strong> Men's</li>
+                <li><strong>Category:</strong> Running, Athletic</li>
+                <li><strong>Care Instructions:</strong> Hand wash with mild detergent, air dry</li>
+              </ul>
+            </div>
+            
+            <div class="tab-content" id="features-tab">
+              <ul class="product-features-list">
+                <li>Responsive Boost midsole for energy return</li>
+                <li>Sock-like fit hugs the foot</li>
+                <li>Lightweight Primeknit upper adapts to your foot</li>
+                <li>Continental™ Rubber outsole for extraordinary grip</li>
+                <li>Torsion System for midfoot integrity</li>
+                <li>Weight: 10.9 oz (size 9)</li>
+              </ul>
+            </div>
+            
+            <div class="tab-content" id="size-fit-tab">
+              <p>This style runs true to size. We recommend ordering your usual size.</p>
+              <p>The Primeknit upper offers a sock-like fit that adapts to the shape of your foot for a supportive feel.</p>
+              <p>For wider feet, consider ordering a half size up for a more comfortable fit.</p>
+              <a href="size-guide.html" class="size-guide-link">View Full Size Guide</a>
+            </div>
+          </div>
+          
+          <div class="product-delivery">
+            <div class="delivery-item">
+              <i class="fas fa-truck"></i>
+              <span>Free shipping on orders over $50</span>
+            </div>
+            <div class="delivery-item">
+              <i class="fas fa-undo"></i>
+              <span>30-day easy returns</span>
+            </div>
+            <div class="delivery-item">
+              <i class="fas fa-shield-alt"></i>
+              <span>100% authentic products</span>
+            </div>
+          </div>
+          
+          <div class="product-share">
+            <h3>Share:</h3>
+            <div class="social-sharing">
+              <a href="#" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Share on Pinterest"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#" aria-label="Share on Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Share via Email"><i class="far fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Product Reviews Section -->
+  <section class="product-reviews section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Customer Reviews</h2>
+      </div>
+      
+      <div class="reviews-summary">
+        <div class="overall-rating">
+          <div class="rating-number">4.7</div>
+          <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="total-reviews">Based on 24 reviews</div>
+          <button class="btn btn-primary write-review-btn">Write a Review</button>
+        </div>
+        
+        <div class="rating-breakdown">
+          <div class="rating-bar">
+            <div class="rating-label">5 Stars</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 75%"></div>
+            </div>
+            <div class="rating-count">18</div>
+          </div>
+          <div class="rating-bar">
+            <div class="rating-label">4 Stars</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 20%"></div>
+            </div>
+            <div class="rating-count">5</div>
+          </div>
+          <div class="rating-bar">
+            <div class="rating-label">3 Stars</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 5%"></div>
+            </div>
+            <div class="rating-count">1</div>
+          </div>
+          <div class="rating-bar">
+            <div class="rating-label">2 Stars</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 0%"></div>
+            </div>
+            <div class="rating-count">0</div>
+          </div>
+          <div class="rating-bar">
+            <div class="rating-<div class="rating-label">2 Stars</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 0%"></div>
+            </div>
+            <div class="rating-count">0</div>
+          </div>
+          <div class="rating-bar">
+            <div class="rating-label">1 Star</div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 0%"></div>
+            </div>
+            <div class="rating-count">0</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reviews-list">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <div class="reviewer-name">Michael J.</div>
+              <div class="review-date">April 12, 2025</div>
+            </div>
+            <div class="review-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="review-title">Best Running Shoes Ever!</div>
+          <div class="review-content">
+            <p>I've been a runner for over 10 years and these are by far the most comfortable shoes I've owned. The cushioning is perfect for long runs, and they've helped reduce my knee pain significantly. Highly recommend!</p>
+          </div>
+          <div class="review-images">
+            <img src="images/reviews/review-img1.jpg" alt="Review Image" class="review-img">
+            <img src="images/reviews/review-img2.jpg" alt="Review Image" class="review-img">
+          </div>
+          <div class="review-meta">
+            <div class="verified-purchase">
+              <i class="fas fa-check-circle"></i> Verified Purchase
+            </div>
+            <div class="review-helpful">
+              <span>Was this review helpful?</span>
+              <button class="helpful-btn">Yes</button>
+              <button class="helpful-btn">No</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <div class="reviewer-name">Sarah T.</div>
+              <div class="review-date">April 5, 2025</div>
+            </div>
+            <div class="review-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="review-title">Great for casual wear too!</div>
+          <div class="review-content">
+            <p>These shoes are not just for running. I wear them daily for work (I'm a nurse) and they're super comfortable for 12-hour shifts. The support is amazing and they look stylish too. Definitely worth the price!</p>
+          </div>
+          <div class="review-meta">
+            <div class="verified-purchase">
+              <i class="fas fa-check-circle"></i> Verified Purchase
+            </div>
+            <div class="review-helpful">
+              <span>Was this review helpful?</span>
+              <button class="helpful-btn">Yes</button>
+              <button class="helpful-btn">No</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-info">
+              <div class="reviewer-name">David K.</div>
+              <div class="review-date">March 29, 2025</div>
+            </div>
+            <div class="review-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+            </div>
+          </div>
+          <div class="review-title">Good but runs small</div>
+          <div class="review-content">
+            <p>The quality and comfort of these shoes are excellent, but they run about a half size small. I had to exchange mine for a larger size. Once I got the right fit, they've been perfect for my morning jogs. Just order a half size up!</p>
+          </div>
+          <div class="review-meta">
+            <div class="verified-purchase">
+              <i class="fas fa-check-circle"></i> Verified Purchase
+            </div>
+            <div class="review-helpful">
+              <span>Was this review helpful?</span>
+              <button class="helpful-btn">Yes</button>
+              <button class="helpful-btn">No</button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- More reviews button -->
+        <div class="load-more">
+          <button class="btn btn-outline load-more-reviews">Load More Reviews</button>
+        </div>
+      </div>
+      
+      <!-- Write Review Form (hidden by default) -->
+      <div class="write-review-form" id="review-form-container">
+        <h3>Write a Review</h3>
+        <form id="review-form">
+          <div class="form-group">
+            <label for="review-rating">Rating:</label>
+            <div class="star-rating">
+              <i class="far fa-star" data-rating="1"></i>
+              <i class="far fa-star" data-rating="2"></i>
+              <i class="far fa-star" data-rating="3"></i>
+              <i class="far fa-star" data-rating="4"></i>
+              <i class="far fa-star" data-rating="5"></i>
+            </div>
+            <input type="hidden" id="review-rating" name="rating" value="0">
+          </div>
+          
+          <div class="form-group">
+            <label for="review-title">Review Title:</label>
+            <input type="text" id="review-title" name="title" placeholder="Summarize your review" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="review-content">Review:</label>
+            <textarea id="review-content" name="content" placeholder="Write your review here" rows="5" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label>Add Photos (optional):</label>
+            <div class="file-upload">
+              <input type="file" id="review-photos" name="photos" multiple accept="image/*">
+              <label for="review-photos" class="file-upload-btn">
+                <i class="fas fa-camera"></i> Upload Photos
+              </label>
+            </div>
+            <div class="upload-preview" id="photo-preview"></div>
+          </div>
+          
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Review</button>
+            <button type="button" class="btn btn-outline cancel-review">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Related Products -->
+  <section class="related-products section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h2>You May Also Like</h2>
+      </div>
+      
+      <div class="product-grid" id="related-products">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/products/related1.jpg" alt="Related Product">
+            <div class="product-actions">
+              <button class="quick-view" data-product-id="2">
+                <i class="fas fa-eye"></i>
+              </button>
+              <button class="add-to-cart" data-product-id="2">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="add-to-wishlist" data-product-id="2">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Air Max Running Shoes</h3>
+            <div class="product-brand">Nike</div>
+            <div class="product-price">
+              <span class="current-price">$149.99</span>
+            </div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(18)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/products/related2.jpg" alt="Related Product">
+            <div class="product-actions">
+              <button class="quick-view" data-product-id="3">
+                <i class="fas fa-eye"></i>
+              </button>
+              <button class="add-to-cart" data-product-id="3">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="add-to-wishlist" data-product-id="3">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">RS-X Sneakers</h3>
+            <div class="product-brand">Puma</div>
+            <div class="product-price">
+              <span class="current-price">$99.99</span>
+              <span class="old-price">$119.99</span>
+            </div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <i class="far fa-star"></i>
+              <span>(12)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/products/related3.jpg" alt="Related Product">
+            <div class="product-actions">
+              <button class="quick-view" data-product-id="4">
+                <i class="fas fa-eye"></i>
+              </button>
+              <button class="add-to-cart" data-product-id="4">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="add-to-wishlist" data-product-id="4">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Classic Leather Sneakers</h3>
+            <div class="product-brand">Reebok</div>
+            <div class="product-price">
+              <span class="current-price">$79.99</span>
+            </div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(22)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/products/related4.jpg" alt="Related Product">
+            <div class="product-actions">
+              <button class="quick-view" data-product-id="5">
+                <i class="fas fa-eye"></i>
+              </button>
+              <button class="add-to-cart" data-product-id="5">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="add-to-wishlist" data-product-id="5">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">574 Core Sneakers</h3>
+            <div class="product-brand">New Balance</div>
+            <div class="product-price">
+              <span class="current-price">$89.99</span>
+              <span class="old-price">$109.99</span>
+            </div>
+            <div class="product-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(15)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Recently Viewed -->
+  <section class="recently-viewed section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Recently Viewed</h2>
+      </div>
+      
+      <div class="product-grid" id="recently-viewed">
+        <!-- Products will be loaded dynamically based on browsing history -->
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer (same as index.html) -->
+  <footer class="footer">
+    <!-- Footer content same as index.html -->
+  </footer>
+  
+  <!-- Quick View Modal (same as index.html) -->
+  <div class="modal" id="quick-view-modal">
+    <!-- Modal content same as index.html -->
+  </div>
+  
+  <!-- Add to Cart Success Modal (same as index.html) -->
+  <div class="modal" id="cart-success-modal">
+    <!-- Modal content same as index.html -->
+  </div>
+  
+  <!-- Back to Top Button -->
+  <button id="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- JavaScript -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product-detail.js"></script>
+</body>
+</html>

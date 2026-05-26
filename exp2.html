@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your shopping cart">
+  <title>Shopping Cart - ShoeStore</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header Section (same as index.html) -->
+  <header class="header">
+    <!-- Header content same as index.html -->
+  </header>
+  
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li>Shopping Cart</li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- Shopping Cart Section -->
+  <section class="cart-section section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h1>Shopping Cart</h1>
+      </div>
+      
+      <div class="cart-content" id="cart-container">
+        <!-- Cart Items Table -->
+        <div class="cart-items">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="cart-items">
+              <!-- Cart Item 1 -->
+              <tr class="cart-item" data-item-id="123">
+                <td class="product-col">
+                  <div class="product-info">
+                    <div class="product-image">
+                      <img src="images/products/cart-item1.jpg" alt="Ultra Boost Running Shoes">
+                    </div>
+                    <div class="product-details">
+                      <h3 class="product-name">Ultra Boost Running Shoes</h3>
+                      <div class="product-meta">
+                        <span class="product-brand">Adidas</span>
+                        <span class="product-size">Size: 9.5</span>
+                        <span class="product-color">Color: Black</span>
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="price-col">$129.99</td>
+                <td class="quantity-col">
+                  <div class="quantity-selector">
+                    <button class="quantity-btn decrease">-</button>
+                    <input type="number" name="quantity" value="1" min="1" max="10">
+                    <button class="quantity-btn increase">+</button>
+                  </div>
+                </td>
+                <td class="subtotal-col">$129.99</td>
+                <td class="remove-col">
+                  <button class="remove-item">
+                    <i class="fas fa-times"></i>
+                  </button>
+                </td>
+              </tr>
+              
+              <!-- Cart Item 2 -->
+              <tr class="cart-item" data-item-id="456">
+                <td class="product-col">
+                  <div class="product-info">
+                    <div class="product-image">
+                      <img src="images/products/cart-item2.jpg" alt="Air Max Running Shoes">
+                    </div>
+                    <div class="product-details">
+                      <h3 class="product-name">Air Max Running Shoes</h3>
+                      <div class="product-meta">
+                        <span class="product-brand">Nike</span>
+                        <span class="product-size">Size: 10</span>
+                        <span class="product-color">Color: Blue</span>
+                      </div>
+                    </div>
+                  </div>
+                </td>
+                <td class="price-col">$149.99</td>
+                <td class="quantity-col">
+                  <div class="quantity-selector">
+                    <button class="quantity-btn decrease">-</button>
+                    <input type="number" name="quantity" value="1" min="1" max="10">
+                    <button class="quantity-btn increase">+</button>
+                  </div>
+                </td>
+                <td class="subtotal-col">$149.99</td>
+                <td class="remove-col">
+                  <button class="remove-item">
+                    <i class="fas fa-times"></i>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div class="cart-actions">
+          <div class="coupon">
+            <input type="text" placeholder="Coupon code" id="coupon-code">
+            <button class="btn btn-outline" id="apply-coupon">Apply Coupon</button>
+          </div>
+          <div class="cart-buttons">
+            <a href="products.html" class="btn btn-outline">Continue Shopping</a>
+            <button class="btn btn-outline" id="update-cart">Update Cart</button>
+          </div>
+        </div>
+        
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+          <h2>Cart Summary</h2>
+          <div class="summary-item">
+            <span class="summary-label">Subtotal</span>
+            <span class="summary-value" id="cart-subtotal">$279.98</span>
+          </div>
+          <div class="summary-item shipping">
+            <span class="summary-label">Shipping</span>
+            <div class="shipping-options">
+              <div class="shipping-option">
+                <input type="radio" name="shipping" id="free-shipping" checked>
+                <label for="free-shipping">Free Shipping (4-7 business days)</label>
+              </div>
+              <div class="shipping-option">
+                <input type="radio" name="shipping" id="express-shipping">
+                <label for="express-shipping">Express Shipping - $12.99 (2-3 business days)</label>
+              </div>
+              <div class="shipping-option">
+                <input type="radio" name="shipping" id="next-day-shipping">
+                <label for="next-day-shipping">Next Day Delivery - $24.99 (1-2 business days)</label>
+              </div>
+            </div>
+          </div>
+          <div class="summary-item discount hidden" id="discount-container">
+            <span class="summary-label">Discount (10% OFF)</span>
+            <span class="summary-value" id="discount-amount">-$27.99</span>
+          </div>
+          <div class="summary-item total">
+            <span class="summary-label">Total</span>
+            <span class="summary-value" id="cart-total">$279.98</span>
+          </div>
+          <a href="checkout.html" class="btn btn-primary checkout-btn">Proceed to Checkout</a>
+          <div class="payment-icons">
+            <img src="images/payment-icons.png" alt="Payment Methods">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Empty Cart Message (hidden by default) -->
+      <div class="empty-cart hidden" id="empty-cart">
+        <div class="empty-cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+        </div>
+        <h2>Your cart is empty</h2>
+        <p>Looks like you haven't added any shoes to your cart yet.</p>
+        <a href="products.html" class="btn btn-primary">Shop Now</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Recently Viewed -->
+  <section class="recently-viewed section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Recently Viewed</h2>
+      </div>
+      
+      <div class="product-grid" id="recently-viewed">
+        <!-- Products will be loaded dynamically based on browsing history -->
+      </div>
+    </div>
+  </section>
+  
+  <!-- You May Also Like Section -->
+  <section class="related-products section-padding">
+    <div class="container">
+      <div class="section-heading">
+        <h2>You May Also Like</h2>
+      </div>
+      
+      <div class="product-grid" id="recommended-products">
+        <!-- Products will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer (same as index.html) -->
+  <footer class="footer">
+    <!-- Footer content same as index.html -->
+  </footer>
+  
+  <!-- Remove Item Confirmation Modal -->
+  <div class="modal" id="remove-item-modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div class="remove-confirmation">
+        <h3>Remove Item?</h3>
+        <p>Are you sure you want to remove this item from your cart?</p>
+        <div class="modal-buttons">
+          <button class="btn btn-outline cancel-remove">Cancel</button>
+          <button class="btn btn-primary confirm-remove">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Back to Top Button -->
+  <button id="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- JavaScript -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
